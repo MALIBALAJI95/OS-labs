@@ -1,0 +1,28 @@
+Memory Usage Report:
+---------------------
+              total        used        free      shared  buff/cache   available
+Mem:          8.1Gi       663Mi       6.7Gi       6.0Mi       718Mi       7.2Gi
+---------------------
+Top 5 Memory Consuming Processes:
+----------------------------------
+    PID COMMAND         %MEM
+   1504 gnome-shell      3.6
+   1860 nautilus         0.8
+   1330 Xorg             0.8
+   1657 evolution-alarm  0.7
+   1340 goa-daemon       0.4
+----------------------------------
+Memory Usage Report:
+---------------------
+              total        used        free      shared  buff/cache   available
+Mem:          8.1Gi       663Mi       6.7Gi       5.0Mi       717Mi       7.2Gi
+---------------------
+Top 5 Memory Consuming Processes:
+----------------------------------
+    PID COMMAND         %MEM
+   1504 gnome-shell      3.6
+   1860 nautilus         0.8
+   1330 Xorg             0.8
+   1657 evolution-alarm  0.7
+   1340 goa-daemon       0.4
+----------------------------------
